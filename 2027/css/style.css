@@ -329,3 +329,77 @@ header.bg-light {
 .col-lg-9 > .row + .row {
 	margin-top: 1.25rem;
 }
+
+/* ---- Key dates box (top of each call) ------------------------------------------------------ */
+.key-dates {
+	background: var(--kcap-paper);
+	border-left: 4px solid var(--kcap-accent);
+	border-radius: 4px;
+	padding: 1.25rem 1.5rem 1rem;
+	margin: 0 0 2rem;
+}
+
+.key-dates h4 {
+	margin-top: 0;
+	margin-bottom: 0.75rem;
+}
+
+.key-dates h5 {
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--kcap-muted);
+	margin: 1rem 0 0.35rem;
+}
+
+.key-dates dl {
+	margin: 0;
+}
+
+.key-dates dl > div {
+	display: grid;
+	grid-template-columns: 11.5rem 1fr;
+	gap: 1rem;
+	padding: 0.4rem 0;
+	border-bottom: 1px solid var(--kcap-line);
+}
+
+.key-dates dl > div:last-child {
+	border-bottom: 0;
+}
+
+.key-dates dt {
+	font-family: var(--kcap-head);
+	font-weight: 600;
+	color: var(--kcap-ink);
+	white-space: nowrap;
+}
+
+.key-dates dd {
+	margin: 0;
+}
+
+.key-dates .deadline dt,
+.key-dates .deadline dd {
+	color: var(--kcap-link);
+	font-weight: 600;
+}
+
+.key-dates .note {
+	font-size: 0.85rem;
+	color: var(--kcap-muted);
+	margin: 0.75rem 0 0;
+}
+
+@media (max-width: 576px) {
+	.key-dates dl > div {
+		grid-template-columns: 1fr;
+		gap: 0;
+	}
+}
+
+.side .side-group {
+	font-weight: 600;
+	color: var(--kcap-ink);
+	margin: 0.9rem 0 0.3rem;
+}
