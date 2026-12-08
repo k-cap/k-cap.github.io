@@ -397,3 +397,9 @@ header.bg-light {
 		gap: 0;
 	}
 }
+
+.side .side-group {
+	font-weight: 600;
+	color: var(--kcap-ink);
+	margin: 0.9rem 0 0.3rem;
+}
