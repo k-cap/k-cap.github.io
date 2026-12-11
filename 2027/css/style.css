@@ -403,3 +403,20 @@ header.bg-light {
 	color: var(--kcap-ink);
 	margin: 0.9rem 0 0.3rem;
 }
+
+.key-dates .submit-btn {
+	display: inline-block;
+	margin-top: 0.9rem;
+	padding: 0.5rem 1.1rem;
+	background: var(--kcap-accent);
+	color: #fff;
+	font-family: var(--kcap-head);
+	font-weight: 600;
+	border-radius: 4px;
+	text-decoration: none;
+}
+
+.key-dates .submit-btn:hover {
+	background: var(--kcap-link);
+	color: #fff;
+}
